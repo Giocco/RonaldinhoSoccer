@@ -90,7 +90,10 @@ public class Main {
         tickets[2].setFromStation("University");
         tickets[2].setToStation("Airport");
         tickets[2].setPrice(200);
-        tickets[2].applyDiscount(50);
+        int checkAge = user.getAge();
+        if (checkAge <= 15) {
+            tickets[2].applyDiscount(50);
+        }
 
         System.out.println("Buying tickets");
         for (Ticket t : tickets) {
